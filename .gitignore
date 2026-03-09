@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/
+*.h5
+*.pt
+*.pth
+*.ckpt
+.env
+wandb/
+*.tar.gz
+*.zip
